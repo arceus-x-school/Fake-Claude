@@ -1,0 +1,1 @@
+curl https://penguingpt.gpgpg4445.workers.dev/v1/models
